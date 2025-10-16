@@ -43,7 +43,7 @@ if(capituloAtual < qtdCapitulos){
     capituloAtual = 1
 }
 audio.src = "./audios/" + capituloAtual + ".mp3"
-textoCapitulo.innerText = "capitulo" + capituloAtual
+textoCapitulo.innerText = "capitulo " + capituloAtual
 }
 
 function capituloAnterior(){
@@ -54,6 +54,7 @@ if(capituloAtual === 1){
     capituloAtual = capituloAtual - 1
 }
 audio.src = "./audios/" + capituloAtual + ".mp3"
+textoCapitulo.innerText = "capitulo " + capituloAtual
 }
 
 botaoPlayPause.addEventListener("click", tocarOuPausar)
